@@ -161,11 +161,12 @@ A self-improving RAG system designed to make responses more accurate, reduce hal
 
 ---
 
+
 ## `05 // SYSTEM DIAGNOSTICS`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anjnesh111-code&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=F2C14E&text_color=C9D1D9&icon_color=5CE1E6&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjnesh111-code&layout=compact&langs_count=6&hide_border=true&bg_color=0A0A0F&title_color=F2C14E&text_color=C9D1D9" alt="Most used programming languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most used programming languages" />
 </p>
 
 <p align="center">

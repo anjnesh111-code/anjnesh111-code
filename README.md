@@ -169,9 +169,7 @@ A self-improving RAG system designed to make responses more accurate, reduce hal
   <img height="165" src="./profile/top-langs.svg" alt="Most used programming languages" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjnesh111-code&bg_color=0A0A0F&color=C9D1D9&title_color=F2C14E&line=B3121E&point=F2C14E&area=true&area_color=5C0A12&hide_border=true&custom_title=ACTIVITY%20TELEMETRY" alt="GitHub contribution activity graph" />
-</p>
+
 
 <h2 align="center">Contribution Activity</h2>
 

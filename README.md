@@ -173,6 +173,17 @@ A self-improving RAG system designed to make responses more accurate, reduce hal
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjnesh111-code&bg_color=0A0A0F&color=C9D1D9&title_color=F2C14E&line=B3121E&point=F2C14E&area=true&area_color=5C0A12&hide_border=true&custom_title=ACTIVITY%20TELEMETRY" alt="GitHub contribution activity graph" />
 </p>
 
+<h2 align="center">Contribution Activity</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/anjnesh111-code/anjnesh111-code/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/anjnesh111-code/anjnesh111-code/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/anjnesh111-code/anjnesh111-code/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 
 ## `06 // MISSION QUEUE`

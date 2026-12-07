@@ -1,232 +1,197 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,35:4A1018,70:9E2632,100:D4A64A&height=230&section=header&text=ANJ NESH%20SINGH%20TOMAR&fontSize=39&fontColor=F5F5F5&fontAlignY=36&desc=AI%20ENGINEERING%20%7C%20RESEARCH%20%7C%20INTELLIGENT%20SYSTEMS&descSize=14&descColor=E0B85C&descAlignY=58&animation=fadeIn" width="100%" alt="Anjnesh Singh Tomar — AI Engineering and Research" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,40:5C0A12,75:B3121E,100:E0B85C&height=240&section=header&text=ANJNESH%20SINGH%20TOMAR&fontSize=40&fontColor=F5F5F5&fontAlignY=36&desc=AI%20ENGINEER%20%C2%B7%20RESEARCHER%20%C2%B7%20SYSTEMS%20BUILDER&descSize=14&descColor=F2C14E&descAlignY=58&animation=fadeIn" width="100%" alt="Anjnesh Singh Tomar: AI Engineer, Researcher, Systems Builder" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2400&pause=700&color=F2C14E&center=true&vCenter=true&width=700&height=45&lines=%3E+INITIALIZING+NEURAL+CORE...;%3E+ALL+SYSTEMS+ONLINE.;I+BUILD+AI+SYSTEMS.;I+CONDUCT+RESEARCH.;I+TURN+IDEAS+INTO+WORKING+PROJECTS." alt="Boot sequence: all systems online. I build AI systems. I conduct research. I turn ideas into working projects." />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=800&color=E0B85C&center=true&vCenter=true&width=700&height=45&lines=SYSTEMS+ONLINE.;BUILDING+INTELLIGENT+MACHINES.;TURNING+RESEARCH+INTO+REAL+SYSTEMS.;ENGINEERING+WHAT+COMES+NEXT." alt="Animated engineering status" />
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-B3121E?style=flat-square&labelColor=0A0A0F" alt="Status: online" />
+  <img src="https://img.shields.io/badge/FOCUS-HEALTHCARE_AI-B3121E?style=flat-square&labelColor=0A0A0F" alt="Focus: healthcare AI" />
+  <img src="https://img.shields.io/badge/MODE-RESEARCH_%26_BUILD-B3121E?style=flat-square&labelColor=0A0A0F" alt="Mode: research and build" />
+</p>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111820?style=for-the-badge&logo=linkedin&logoColor=E0B85C)](https://www.linkedin.com/in/anjnesh-singh-tomar-05a4b3297)
-[![GitHub](https://img.shields.io/badge/GITHUB-111820?style=for-the-badge&logo=github&logoColor=E0B85C)](https://github.com/anjnesh111-code)
-[![Kaggle](https://img.shields.io/badge/KAGGLE-111820?style=for-the-badge&logo=kaggle&logoColor=E0B85C)](https://www.kaggle.com/anjneshsinghtomar)
-
-<br/>
-
-**AI ENGINEER IN PROGRESS · RESEARCH-DRIVEN · BUILDER**
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/anjnesh-singh-tomar-05a4b3297"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=F2C14E" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/anjnesh111-code"><img src="https://img.shields.io/badge/GITHUB-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="GitHub profile" /></a>
+  <a href="https://www.kaggle.com/anjneshsinghtomar"><img src="https://img.shields.io/badge/KAGGLE-0A0A0F?style=for-the-badge&logo=kaggle&logoColor=F2C14E" alt="Kaggle profile" /></a>
+</p>
 
 ---
 
-## `01 // SYSTEM PROFILE`
+## `01 // OPERATOR PROFILE`
 
-```yaml
-IDENTITY:
-  name: Anjnesh Singh Tomar
-  discipline: Artificial Intelligence & Data Science
-  role: AI/ML Engineer | Researcher
+```text
+> sys.boot --operator "Anjnesh Singh Tomar"
 
-CORE_DIRECTIVES:
-  - Build intelligent systems
-  - Make machine learning interpretable
-  - Develop reliable AI applications
-  - Turn research ideas into working software
+  [ OK ]  discipline ......... B.Tech, Artificial Intelligence & Data Science
+  [ OK ]  core_function ...... build AI systems · conduct research
+  [ OK ]  primary_focus ...... healthcare AI · explainable ML · biomedical signals
+  [ OK ]  secondary .......... LLM systems · RAG · agentic workflows
+  [ OK ]  evaluation ......... leakage-aware · within- and cross-subject
+  [ .. ]  manuscripts ........ under peer review
 
-RESEARCH_DOMAINS:
-  - Healthcare AI
-  - Explainable Machine Learning
-  - Biomedical Signal Processing
-  - Representation Learning
-  - Generative AI & Autonomous Agents
-
-CURRENT_STATUS:
-  research: Manuscripts under peer review
-  development: Active
-  learning_mode: Always-on
+  ALL SYSTEMS NOMINAL.
 ```
 
-I work at the intersection of **machine learning research and practical AI engineering**. My primary interests include healthcare AI, explainable models, biomedical signals, and reliable evaluation of machine learning systems.
+I work where **machine learning research meets AI engineering**. My main focus is healthcare AI: interpretable risk prediction, biomedical signals, and evaluation that holds up on data a model has never seen. I also build LLM-powered systems, including retrieval-augmented generation pipelines and agentic workflows.
 
-I also enjoy building LLM-powered applications, retrieval-augmented generation pipelines, and agentic workflows.
-
-My approach is simple: understand the problem, build the system, test the assumptions, and make the results explainable.
+My method: understand the problem, build the system, test the assumptions, and make the results explainable.
 
 ---
 
-## `02 // TECHNOLOGY CORE`
+## `02 // ARSENAL`
 
-<div align="center">
+<p align="center"><b>▸ PROGRAMMING & DATA</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0A0A0F?style=for-the-badge&logo=python&logoColor=F2C14E" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-0A0A0F?style=for-the-badge&logo=postgresql&logoColor=F2C14E" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-0A0A0F?style=for-the-badge&logo=javascript&logoColor=F2C14E" alt="JavaScript" />
+</p>
 
-**PROGRAMMING & DATA**
+<p align="center"><b>▸ MACHINE LEARNING</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-0A0A0F?style=for-the-badge&logo=pytorch&logoColor=F2C14E" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-0A0A0F?style=for-the-badge&logo=scikitlearn&logoColor=F2C14E" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-0A0A0F?style=for-the-badge&logo=pandas&logoColor=F2C14E" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0A0A0F?style=for-the-badge&logo=numpy&logoColor=F2C14E" alt="NumPy" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-111820?style=for-the-badge&logo=python&logoColor=E0B85C)
-![SQL](https://img.shields.io/badge/SQL-111820?style=for-the-badge&logo=postgresql&logoColor=E0B85C)
-![JavaScript](https://img.shields.io/badge/JavaScript-111820?style=for-the-badge&logo=javascript&logoColor=E0B85C)
+<p align="center"><b>▸ GENERATIVE AI & AGENTS</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-0A0A0F?style=for-the-badge&logo=langchain&logoColor=F2C14E" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0A0A0F?style=for-the-badge&logo=huggingface&logoColor=F2C14E" alt="Hugging Face Transformers" />
+  <img src="https://img.shields.io/badge/RAG_Pipelines-0A0A0F?style=for-the-badge" alt="RAG pipelines" />
+  <img src="https://img.shields.io/badge/AI_Agents-0A0A0F?style=for-the-badge" alt="AI agents" />
+</p>
 
-**MACHINE LEARNING & DEEP LEARNING**
+<p align="center"><b>▸ BACKEND & DEPLOYMENT</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-0A0A0F?style=for-the-badge&logo=fastapi&logoColor=F2C14E" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Streamlit-0A0A0F?style=for-the-badge&logo=streamlit&logoColor=F2C14E" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0A0A0F?style=for-the-badge&logo=postgresql&logoColor=F2C14E" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-0A0A0F?style=for-the-badge&logo=docker&logoColor=F2C14E" alt="Docker" />
+</p>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-111820?style=for-the-badge&logo=pytorch&logoColor=E65A46)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-111820?style=for-the-badge&logo=scikitlearn&logoColor=E0B85C)
-![Pandas](https://img.shields.io/badge/Pandas-111820?style=for-the-badge&logo=pandas&logoColor=E0B85C)
-![NumPy](https://img.shields.io/badge/NumPy-111820?style=for-the-badge&logo=numpy&logoColor=E0B85C)
-
-**GENERATIVE AI & INTELLIGENT SYSTEMS**
-
-![LangChain](https://img.shields.io/badge/LangChain-111820?style=for-the-badge&logo=langchain&logoColor=E0B85C)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-111820?style=for-the-badge&logo=huggingface&logoColor=E0B85C)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-111820?style=for-the-badge&logoColor=E0B85C)
-![AI Agents](https://img.shields.io/badge/AI_Agents-111820?style=for-the-badge&logoColor=E0B85C)
-
-**BACKEND & DEPLOYMENT**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-111820?style=for-the-badge&logo=fastapi&logoColor=E0B85C)
-![Streamlit](https://img.shields.io/badge/Streamlit-111820?style=for-the-badge&logo=streamlit&logoColor=E0B85C)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111820?style=for-the-badge&logo=postgresql&logoColor=E0B85C)
-![Docker](https://img.shields.io/badge/Docker-111820?style=for-the-badge&logo=docker&logoColor=E0B85C)
-
-**ENGINEERING TOOLS**
-
-![Git](https://img.shields.io/badge/Git-111820?style=for-the-badge&logo=git&logoColor=E0B85C)
-![GitHub](https://img.shields.io/badge/GitHub-111820?style=for-the-badge&logo=github&logoColor=E0B85C)
-![Kaggle](https://img.shields.io/badge/Kaggle-111820?style=for-the-badge&logo=kaggle&logoColor=E0B85C)
-
-</div>
+<p align="center"><b>▸ ENGINEERING TOOLS</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0A0A0F?style=for-the-badge&logo=git&logoColor=F2C14E" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Kaggle-0A0A0F?style=for-the-badge&logo=kaggle&logoColor=F2C14E" alt="Kaggle" />
+</p>
 
 ---
 
-## `03 // DEPLOYED PROJECTS`
+## `03 // WORKSHOP — BUILD LOG`
 
-> **ENGINEERING LOG // SELECTED BUILDS**
+### ◈ MK-01 · SPEC2TEST
+**AI-assisted requirements-to-verification system**
 
-### ◈ 01 — SPEC2TEST
-**AI-assisted Requirements-to-Verification System**
+`CLASS: AGENTIC AI` `CORE: IBM BOB 2.0 AGENT MODE` `OUTPUT: TRACEABILITY`
 
-`AGENTIC AI` `SOFTWARE ENGINEERING` `TEST AUTOMATION`
+An AI-assisted verification workflow that connects specifications to source code and tests, traces each requirement to evidence, finds coverage gaps, and supports release verification.
 
-An AI-assisted software verification workflow built with IBM Bob 2.0 Agent Mode. It connects requirements to source code and tests, identifies coverage gaps, and generates traceability and verification reports.
-
-| Demonstration metric | Initial | Final |
-|:--|:--:|:--:|
+| Diagnostic (reported demo) | Initial | Final |
+| :-- | :-: | :-: |
 | Passing tests | 20 / 21 | **37 / 37** |
 | Requirements verified | — | **6 / 7** |
 | Test functions added | — | **16** |
+| Production fixes | — | **1** boundary condition |
 
-[![Explore Repository](https://img.shields.io/badge/ACCESS_PROJECT-111820?style=for-the-badge&logo=github&logoColor=E0B85C)](https://github.com/anjnesh111-code/spec2test)
+<a href="https://github.com/anjnesh111-code/spec2test"><img src="https://img.shields.io/badge/ACCESS_REPOSITORY-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="Spec2Test repository" /></a>
 
-### ◈ 02 — WEARABLE HEART RISK PREDICTION
-**Physiological Signal Analysis & Machine Learning**
+### ◈ MK-02 · WEARABLE HEART RISK PREDICTION
+**Physiological signal analysis and machine learning**
 
-`BIOMEDICAL AI` `HRV` `CROSS-SUBJECT EVALUATION`
+`CLASS: BIOMEDICAL AI` `CORE: HRV FEATURES` `TEST: CROSS-SUBJECT`
 
-A machine learning pipeline using wearable physiological signals and HRV-based feature extraction on the WESAD dataset. Evaluates within-subject and cross-subject performance to investigate model generalization to unseen participants.
+A machine learning pipeline that predicts stress and heart risk from wearable signals, using HRV-based feature extraction on the WESAD dataset. Within-subject and cross-subject evaluation tests how well models generalize to people they have never seen.
 
-[![Explore Repository](https://img.shields.io/badge/ACCESS_PROJECT-111820?style=for-the-badge&logo=github&logoColor=E0B85C)](https://github.com/anjnesh111-code/Wearable-heart-risk-prediction-fs1)
+<a href="https://github.com/anjnesh111-code/Wearable-heart-risk-prediction-fs1"><img src="https://img.shields.io/badge/ACCESS_REPOSITORY-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="Wearable Heart Risk Prediction repository" /></a>
 
-### ◈ 03 — HEART-Rx
-**Multi-Agent Cardiovascular Risk Screening Prototype**
+### ◈ MK-03 · HEART-Rx
+**Multi-agent cardiovascular risk screening prototype**
 
-`MULTI-AGENT SYSTEMS` `MODEL FUSION` `SHAP`
+`CLASS: MULTI-AGENT` `CORE: MODEL FUSION` `EXPLAIN: SHAP`
 
-A research prototype using synthetic longitudinal health data. Combines multiple machine learning model outputs and uses SHAP to explain risk estimates.
+A research prototype built on synthetic longitudinal health data. It combines the outputs of several machine learning models and explains each risk estimate with SHAP.
 
-*Prototype based on synthetic data; not a clinical diagnostic tool.*
+*Research prototype on synthetic data; not a clinical diagnostic tool.*
 
-[![Open Kaggle Notebook](https://img.shields.io/badge/ACCESS_NOTEBOOK-111820?style=for-the-badge&logo=kaggle&logoColor=E0B85C)](https://www.kaggle.com/code/anjneshsinghtomar/heartrx)
+<a href="https://www.kaggle.com/code/anjneshsinghtomar/heartrx"><img src="https://img.shields.io/badge/ACCESS_NOTEBOOK-0A0A0F?style=for-the-badge&logo=kaggle&logoColor=F2C14E" alt="HEART-Rx Kaggle notebook" /></a>
 
-### ◈ 04 — RSNA KNEE ABNORMALITY DETECTION
-**Computer Vision for Medical Imaging**
+### ◈ MK-04 · RSNA KNEE ABNORMALITY DETECTION
+**Computer vision for medical imaging**
 
-`COMPUTER VISION` `MEDICAL IMAGING` `CLASSIFICATION`
+`CLASS: COMPUTER VISION` `DOMAIN: MEDICAL IMAGING` `TASK: CLASSIFICATION`
 
-A computer vision and machine learning project focused on classifying abnormalities in knee imaging in the context of knee osteoarthritis.
+A computer vision and machine learning project that classifies abnormalities in knee imaging, in the setting of knee osteoarthritis.
 
-[![Explore Repository](https://img.shields.io/badge/ACCESS_PROJECT-111820?style=for-the-badge&logo=github&logoColor=E0B85C)](https://github.com/anjnesh111-code/RSNA-Knee-Osteoarthritis-Abnormality-Detection)
+<a href="https://github.com/anjnesh111-code/RSNA-Knee-Osteoarthritis-Abnormality-Detection"><img src="https://img.shields.io/badge/ACCESS_REPOSITORY-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="RSNA Knee Abnormality Detection repository" /></a>
 
-### ◈ 05 — ADVANCED RAG SYSTEM
-**Context-Aware Retrieval-Augmented Generation**
+### ◈ MK-05 · ADVANCED RAG SYSTEM
+**Self-improving retrieval-augmented generation**
 
-`LLMs` `RETRIEVAL` `CONTEXT ENGINEERING`
+`CLASS: LLM SYSTEMS` `CORE: RETRIEVAL` `GOAL: FEWER HALLUCINATIONS`
 
-A retrieval-augmented generation system designed to improve response relevance through context-aware retrieval and more structured handling of complex queries.
+A self-improving RAG system designed to make responses more accurate, reduce hallucinations, and handle complex queries through context-aware retrieval.
 
-[![Explore Repository](https://img.shields.io/badge/ACCESS_PROJECT-111820?style=for-the-badge&logo=github&logoColor=E0B85C)](https://github.com/anjnesh111-code/Advanced-Rag-System)
+<a href="https://github.com/anjnesh111-code/Advanced-Rag-System"><img src="https://img.shields.io/badge/ACCESS_REPOSITORY-0A0A0F?style=for-the-badge&logo=github&logoColor=F2C14E" alt="Advanced RAG System repository" /></a>
 
-**ADDITIONAL BUILDS**
-
-[Smart Resume Screener](https://github.com/anjnesh111-code/Smart-Resume-Screener) · [RAG Support Pipeline](https://github.com/anjnesh111-code/rag-support-pipeline) · [USPTO Inventor–Patent CPC Pipeline](https://github.com/anjnesh111-code/uspto-inventor-patent-cpc-pipeline)
+<sub><b>ADDITIONAL BUILDS:</b> <a href="https://github.com/anjnesh111-code/Smart-Resume-Screener">Smart Resume Screener</a> · <a href="https://github.com/anjnesh111-code/rag-support-pipeline">RAG Support Pipeline</a> · <a href="https://github.com/anjnesh111-code/uspto-inventor-patent-cpc-pipeline">USPTO Inventor–Patent CPC Pipeline</a></sub>
 
 ---
 
-## `04 // RESEARCH & DEVELOPMENT`
-
-**CURRENT RESEARCH DIRECTIONS**
+## `04 // R&D LAB`
 
 | Research area | Technical focus |
-|:--|:--|
-| Cardiovascular AI | Interpretable risk prediction and model attribution |
-| Biomedical Signals | EEG classification and signal processing |
-| Model Evaluation | Leakage-aware validation and generalization |
-| Representation Learning | Feature representations and transfer learning |
+| :-- | :-- |
+| Cardiovascular AI | Interpretable risk prediction |
+| Biomedical signals | Signal processing and EEG classification |
+| Model evaluation | Leakage-aware validation and generalization |
+| Representation learning | Representations that generalize across subjects and domains |
 | Explainable AI | SHAP and model interpretability |
-| Generative AI | LLM applications, RAG and agentic systems |
+| Computational modelling | Modelling systems from data |
 
-**RESEARCH MILESTONES**
+**MILESTONES**
 
-- Research manuscripts currently under peer review.
-- Research work accepted for presentation at a student research showcase.
-
-*Manuscripts under review are not presented as published work.*
+- Research manuscripts currently under peer review
+- Research accepted for presentation at a student research showcase
 
 ---
 
-## `05 // GITHUB TELEMETRY`
+## `05 // SYSTEM DIAGNOSTICS`
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anjnesh111-code&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=F2C14E&text_color=C9D1D9&icon_color=5CE1E6&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjnesh111-code&layout=compact&langs_count=6&hide_border=true&bg_color=0A0A0F&title_color=F2C14E&text_color=C9D1D9" alt="Most used programming languages" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anjnesh111-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0B85C&text_color=C9D1D9&icon_color=E65A46&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjnesh111-code&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=E0B85C&text_color=C9D1D9" alt="Most used programming languages" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjnesh111-code&bg_color=0D1117&color=C9D1D9&title_color=E0B85C&line=E65A46&point=E0B85C&area=true&area_color=4A1018&hide_border=true&custom_title=ENGINEERING%20ACTIVITY" alt="GitHub contribution activity graph" />
-
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjnesh111-code&bg_color=0A0A0F&color=C9D1D9&title_color=F2C14E&line=B3121E&point=F2C14E&area=true&area_color=5C0A12&hide_border=true&custom_title=ACTIVITY%20TELEMETRY" alt="GitHub contribution activity graph" />
+</p>
 
 ---
 
-## `06 // NEXT OBJECTIVES`
+## `06 // MISSION QUEUE`
 
 ```text
-[ IN PROGRESS ]  Advance deep learning and AI research
-[ IN PROGRESS ]  Build reliable agentic AI applications
-[ EXPLORING    ]  Computational modelling
-[ EXPLORING    ]  Healthcare AI and intelligent systems
-[ ALWAYS ON    ]  Learn. Experiment. Build. Evaluate.
+[ ACTIVE    ]  Healthcare AI · interpretable risk prediction
+[ ACTIVE    ]  Reliable agentic and RAG systems
+[ EXPLORING ]  Computational modelling · representation learning
+[ ALWAYS ON ]  Learn → Build → Evaluate → Explain
 ```
 
 ---
 
-<div align="center">
+<p align="center">
+  <b>THE FUTURE IS BUILT, NOT PREDICTED.</b><br />
+  <sub>Open to research collaborations in healthcare AI, explainable ML and intelligent systems. Connect on <a href="https://www.linkedin.com/in/anjnesh-singh-tomar-05a4b3297">LinkedIn</a>.</sub>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=E0B85C&center=true&vCenter=true&width=650&height=40&lines=THE+FUTURE+IS+BUILT%2C+NOT+PREDICTED.;RESEARCH+THAT+SHIPS.+SYSTEMS+THAT+CAN+BE+EXPLAINED." alt="Closing statement" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C14E,45:B3121E,100:0A0A0F&height=120&section=footer" width="100%" alt="Footer banner" />
+</p>
 
-<br/>
-
-**BUILDING INTELLIGENCE. ENGINEERING IMPACT.**
-
-<br/>
-
-Interested in research collaborations and engineering opportunities in healthcare AI, explainable machine learning, and intelligent systems.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/anjnesh-singh-tomar-05a4b3297)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0: D4A64A,45:9E2632,100:080B12&height=120&section=footer" width="100%" alt="Footer banner" />
-
-<sub>PERSONAL ENGINEERING TERMINAL · ANJNESH SINGH TOMAR</sub>
-
-</div>
+<p align="center"><sub>OPERATOR TERMINAL · ANJNESH SINGH TOMAR</sub></p>
